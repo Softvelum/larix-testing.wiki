@@ -1,7 +1,7 @@
 This Wiki will contain a detailed description of regression tests which Softvelum team uses for checking every new public release of mobile products.
 
 Here are the functional areas which we test or plan testing. Respective Wiki pages will added soon.
-* [Larix Broadcaster for Android: connectivity](../Larix-Broadcaster-Android-connectivity)
+* [Larix Broadcaster for Android: connectivity](https://github.com/WMSPanel/larix-testing/wiki/Larix-Broadcaster-Android-connectivity)
 * Larix Broadcaster for iOS: connectivity
 * Larix Broadcaster for Android: capture
 * Larix Broadcaster for iOS: capture
