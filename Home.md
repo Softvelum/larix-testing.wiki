@@ -15,3 +15,5 @@ These areas will be described soon:
 **Connectivity** tests check all features related for transmission via supported protocols: RTMP, RTMPS, RTSP, SRT, (and soon) RIST.
 
 **Capture** tests check if video and audio are captured and transformed properly, along with recording.
+
+We use [Larix Grove](https://softvelum.com/larix/grove/) for easy import of connections' settings across devices.
