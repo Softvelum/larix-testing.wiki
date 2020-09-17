@@ -2,7 +2,7 @@ Here is a regression testing plan of Larix Broadcaster application for Android.
 
 
 * Larix is set to stream 720p@30fps encoded to H.264 unless otherwise is specified.
-* Plus (+) symbol means this test is applicable and is performed during regression testing. If the cell is empty, the test is not run.
+* Plus (+) symbol means this test is performed via this protocol. If the cell is empty, the test is not run.
 * Target app is the receiving software which this test is run with.
 * Each test is run for 5 minutes unless otherwise is specified: we test if the connection is established and the content is delivered.
 * No authentication is set by default, unless otherwise is specified in tests.
@@ -11,7 +11,7 @@ Here is a regression testing plan of Larix Broadcaster application for Android.
 
 
 |Feature|Target app|RTMP|SRT|RTSP|Comments|
-|---|---|---|---|---|---|
+|---|---|:---:|:---:|:---:|---|
 |Basic Nimble|Nimble|+|+|+||
 |Nimble SSL|Nimble|+|||RTMP over SSL|
 |Basic Wowza|Wowza|+|+|+||
@@ -27,8 +27,8 @@ Here is a regression testing plan of Larix Broadcaster application for Android.
 |RTMP Auth|Nimble|+|||Target type="RTMP authentication" user+password|
 |RTMP Auth|Wowza|+|||Target type="RTMP authentication"|
 |RTMP Auth|Wowza Cloud|+|||Target type="RTMP authentication"|
-|Limelight Auth|Limelight CDN|+|||Target type="Limelight", tested via Dacast|
-|Akamai Auth|Akamai CDN|+|||Target type="Akamai", tested via Dacast|
+|Limelight Auth|Limelight|+|||Target type="Limelight"|
+|Akamai Auth|Akamai|+|||Target type="Akamai"|
 |RTSP Auth|Nimble|||+|Standard RTSP authentication user+password|
 |SRT passphrase|Nimble||+||Test SRT encryption|
 |SRT passphrase|srt-live-transmit||+||Test SRT encryption|
@@ -51,5 +51,6 @@ Some side notes:
 * Nimble = Nimble Streamer
 * Wowza = Wowza Streaming Engine
 * Wowza Cloud = Wowza Streaming Cloud
+* Akamai CDN and Limelight CDN authentication targets are tested via Dacast web service.
 * SRTMini = SRTMiniServer by Garanin Apps
 * srt-live-transmit is an official reference tool for SRT library
