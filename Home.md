@@ -1,8 +1,10 @@
-This Wiki will contain a detailed description of regression tests which Softvelum team uses for checking every new public release of mobile products.
+This Wiki contains a detailed description of regression tests which Softvelum team uses for checking every public release of mobile products prior to publication.
 
-Here are the functional areas which we test or plan testing. Respective Wiki pages will added soon.
+Here are the functional areas which we test or plan testing.
 * [Larix Broadcaster for Android: connectivity](https://github.com/WMSPanel/larix-testing/wiki/Larix-Broadcaster-Android-connectivity)
 * [Larix Broadcaster for iOS: connectivity](https://github.com/WMSPanel/larix-testing/wiki/Larix-Broadcaster-iOS-connectivity)
+
+These areas will be described soon:
 * Larix Broadcaster for Android: capture
 * Larix Broadcaster for iOS: capture
 * Larix Screencaster for Android: connectivity+capture
@@ -10,6 +12,6 @@ Here are the functional areas which we test or plan testing. Respective Wiki pag
 * Larix Player for Android: connectivity
 * Larix Player for iOS: connectivity
 
-Connectivity tests check all features related for transmission via supported protocols: RTMP, RTMPS, RTSP, SRT, (and soon) RIST.
+**Connectivity** tests check all features related for transmission via supported protocols: RTMP, RTMPS, RTSP, SRT, (and soon) RIST.
 
-Capture tests check if video and audio are captured and transformed properly, along with recording.
+**Capture** tests check if video and audio are captured and transformed properly, along with recording.
