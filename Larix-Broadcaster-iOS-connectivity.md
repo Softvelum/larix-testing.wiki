@@ -1,4 +1,4 @@
-Here is a regression testing plan of Larix Broadcaster application for iOS.
+Here is a regression testing plan of [Larix Broadcaster](https://softvelum.com/larix/ios/) application for iOS.
 
 
 * Larix is set to stream 720p@30fps encoded to H.264 unless otherwise is specified.
@@ -18,7 +18,7 @@ Here is a regression testing plan of Larix Broadcaster application for iOS.
 |Wowza SSL|Wowza|+|||RTMP over SSL|
 |Wowza Cloud|Wowza Cloud|+|+|+||
 |Basic vMix|vMix||+|||
-|Stransmit|srt-live-transmit||+|||
+|SRT transmit|srt-live-transmit||+|||
 |YouTube|YouTube Live|+||||
 |Facebook|Facebook Live|+|||Facebook works only via RTMPS|
 |Twitch|Twitch|+||||
