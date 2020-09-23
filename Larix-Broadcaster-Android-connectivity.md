@@ -52,6 +52,7 @@ Some side notes:
 * Wowza = Wowza Streaming Engine
 * Wowza Cloud = Wowza Streaming Cloud
 * Akamai CDN and Limelight CDN authentication targets are tested via Dacast web service.
+* OBS = Open Broadcaster Software OBS Studio
 * SRTMini = SRTMiniServer by Garanin Apps
 * srt-live-transmit is an official reference tool for SRT library
 
