@@ -45,10 +45,6 @@ Here is a regression testing plan of [Larix Broadcaster](https://softvelum.com/l
 |30|Endurance test|Nimble|+|+|+|Make it sweat! Run 3 simultaneous connections for at least 1 hour without stopping, periodically set pauses, switch cameras etc.|
 
 
-
-***
-
-
 Some side notes:
 * Nimble = Nimble Streamer
 * Wowza = Wowza Streaming Engine
@@ -56,3 +52,20 @@ Some side notes:
 * Akamai CDN and Limelight CDN authentication targets are tested via Dacast web service.
 * SRTMini = SRTMiniServer by Garanin Apps
 * srt-live-transmit is an official reference tool for SRT library
+
+
+***
+
+### Release life cycle
+
+This is the usual cycle of Larix Broadcaster releases for Android.
+
+1. Developers make initial testing.
+1. New release is uploaded to Internal testing track in Google Play Console.
+1. Test team runs regression tests, depending on changes.
+1. If some updates are needed, they are released into Internal testing track.
+1. Once the build passed all planned tests, it's promoted into Opened testing track in Google Play Console.
+1. Being in Opened testing, the build is installed by end users, dev team tracks the users' feedback.
+1. If some fixes or new features appear, a new build is made and tested via Internal track before promoting into Beta.
+1. After several days of Beta usage, the build is promoted into Production track.
+
