@@ -1,4 +1,4 @@
-Here is a regression testing plan of [Larix Screencaster](https://softvelum.com/larix/ios/) application for iOS.
+Here is a regression testing plan of [Larix Screencaster](https://softvelum.com/larix/) application. This test plan is applicable for Screencaster on both iOS and Android.
 This is similar to testing the Broadcaster but some tests are not there. Some features are not applicable here, some product targets are skipped for the sake of simplicity.
 
 * Larix is set to stream in H.264 unless otherwise is specified.
