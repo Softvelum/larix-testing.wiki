@@ -1,6 +1,6 @@
 This Wiki contains a detailed description of regression tests which Softvelum team uses for checking every public release of [mobile products](https://softvelum.com/mobile/) prior to publication.
 
-Here are the test plans which we use for all features related for transmission via supported protocols: RTMP, RTMPS, RTSP, SRT, RIST.
+Here are the test plans which we use for all features related for transmission via supported protocols: RTMP, RTMPS, RTSP, SRT, RIST. Each applicable test is then set up on tester's device for further streaming. The results are checked on receiver side using its playback output.
 * [Larix Broadcaster for Android](https://github.com/WMSPanel/larix-testing/wiki/Larix-Broadcaster-Android-connectivity)
 * [Larix Broadcaster for iOS](https://github.com/WMSPanel/larix-testing/wiki/Larix-Broadcaster-iOS-connectivity)
 * [Larix Screencaster for Android and iOS](https://github.com/WMSPanel/larix-testing/wiki/Larix-Screencaster-iOS-and-Android-connectivity)
