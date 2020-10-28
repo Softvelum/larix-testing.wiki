@@ -4,6 +4,7 @@ This is similar to testing the Broadcaster but some tests are not there. Some fe
 * Larix is set to stream in H.264 unless otherwise is specified.
 * Plus (+) symbol means this test is performed via this protocol. If the cell is empty, the test is not run.
 * Target app is the receiving software which this test is run with.
+* We use [Larix Grove](https://softvelum.com/larix/grove/) for easier setup of connections' details on testers' devices.
 * Each test is run for 5 minutes unless otherwise is specified: we test if the connection is established and the content is delivered.
 * No authentication is set by default, unless otherwise is specified in tests.
 
