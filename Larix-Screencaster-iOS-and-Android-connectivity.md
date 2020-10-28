@@ -7,42 +7,13 @@ This is similar to testing the Broadcaster but some tests are not there. Some fe
 * Each test is run for 5 minutes unless otherwise is specified: we test if the connection is established and the content is delivered.
 * No authentication is set by default, unless otherwise is specified in tests.
 
-***
-
 ### Full regression test
-
-|#|Feature|Target app|RTMP|SRT|RTSP|RIST|Comments|
+|#|Feature&nbsp;Test&nbsp;Name|Target&nbsp;Application|RTMP|SRT|RTSP|RIST|Comments|
 |---|---|---|:---:|:---:|:---:|:---:|---|
-|1|Basic Nimble|Nimble|+|+|+|+||
-|2|Nimble SSL|Nimble|+||||RTMP over SSL|
-|3|Basic Wowza|Wowza|+|+|+|||
-|4|Wowza SSL|Wowza|+||||RTMP over SSL|
-|5|Wowza Cloud|Wowza Cloud|+|+|+|||
-|6|Basic vMix|vMix||+||||
-|7|SRT transmit|srt-live-transmit||+||||
-|8|SRT OBS|OBS||+||||
-|9|YouTube|YouTube Live|+|||||
-|10|Facebook|Facebook Live|+||||Facebook works only via RTMPS|
-|11|Twitch|Twitch|+|||||
-|12|Periscope|Periscope|+||||Target type="Periscope"|
-|13|URL Auth|Nimble|+||||Target type="Default", URL-based authentication with "rtmpauth="|
-|14|RTMP Auth|Nimble|+||||Target type="RTMP authentication" user+password|
-|15|RTMP Auth|Wowza|+||||Target type="RTMP authentication"|
-|16|RTMP Auth|Wowza Cloud|+||||Target type="RTMP authentication"|
-|17|Limelight Auth|Limelight|+||||Target type="Limelight"|
-|18|Akamai Auth|Akamai|+||||Target type="Akamai"|
-|19|RTSP Auth|Nimble|||+||Standard RTSP authentication user+password|
-|20|SRT passphrase|Nimble||+|||Test SRT encryption|
-|21|Nimble streamid|Nimble||+|||Test SRT streamid parameter|
-|22|H.265|Nimble|+|+|+||Check if HEVC is delivered and played|
-|23|Endurance test|Nimble|+|+||+|Make it sweat! Run 3 simultaneous connections for at least 1 hour without stopping, periodically set pauses, switch cameras etc.|
-
-***
-
-Some side notes:
-* Nimble = Nimble Streamer
-* Wowza = Wowza Streaming Engine
-* Wowza Cloud = Wowza Streaming Cloud
-* Akamai CDN and Limelight CDN authentication targets are tested via Dacast web service.
-* OBS = Open Broadcaster Software OBS Studio
-* ristreceiver is an official reference tool for libRIST library
+|1|Basic streaming|Nimble|+|+|+|+|Stream into Nimble Streamer|
+|2|HEVC to Nimble|Nimble|+|+|+||Check if H.265 is delivered and played|
+|3|Endurance test|Nimble|+|+||+|Make it sweat! Run 3 simultaneous connections for at least 1 hour without stopping, periodically set pauses, switch cameras etc.|
+|4|Basic Wowza|Wowza|+|+|+||Stream into Wowza Streaming Engine|
+|5|Wowza Cloud|Wowza Cloud|+|+|+||Stream into Wowza Streaming Cloud|
+|6|Basic vMix|vMix||+|||Stream into vMix|
+|7|SRT OBS|OBS||+|||Stream into Open Broadcaster Software OBS Studio media source|
