@@ -14,6 +14,7 @@ This is the usual cycle of Larix Broadcaster releases for Android.
 Some notes on tests table:
 * Larix is set to stream 720p@30fps encoded to H.264 unless otherwise is specified.
 * Target application is the receiving software which this test is run with.
+* We use [Larix Grove](https://softvelum.com/larix/grove/) for easier setup of connections' details on testers' devices.
 * Each test is run for 5 minutes unless otherwise is specified: we test if the connection is established and the content is delivered.
 * No authentication is set by default, unless otherwise is specified in tests.
 * Plus (+) symbol means this test is applicable and is performed via this protocol. If the cell is empty, the test is not run.
