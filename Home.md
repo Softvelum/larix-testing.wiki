@@ -5,7 +5,7 @@ Here are the test plans which we use for all features related for transmission v
 * [Larix Broadcaster for iOS](https://github.com/WMSPanel/larix-testing/wiki/Larix-Broadcaster-iOS-connectivity)
 * [Larix Screencaster for Android and iOS](https://github.com/WMSPanel/larix-testing/wiki/Larix-Screencaster-iOS-and-Android-connectivity)
 
-Most of the time, Android and iOS connectivity feature sets are equal for Android and iOS so Screencaster plan is combined. However, Broadcaster features may vary due to platforms' limitations or just because they become available earlier on one of the platforms.
+Most of the time, Android and iOS connectivity feature sets are equal for Android and iOS so Screencaster plan is combined. However, Broadcaster features may vary due to platforms' limitations or just because they become available earlier on one of the platforms. We use [Larix Grove](https://softvelum.com/larix/grove/) for sharing test connections across our devices.
 
 Other functional tests like image orientation, ABR, audio processing, stream recording or new features tests are also run depending on what features were affected during development process.
 
