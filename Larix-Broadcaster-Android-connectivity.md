@@ -16,8 +16,9 @@ Some notes on tests table:
 * Target application is the receiving software which this test is run with.
 * Each test is run for 5 minutes unless otherwise is specified: we test if the connection is established and the content is delivered.
 * No authentication is set by default, unless otherwise is specified in tests.
-* Plus (+) symbol means this test is performed via this protocol. If the cell is empty, the test is not run.
-
+* Plus (+) symbol means this test is applicable and is performed via this protocol. If the cell is empty, the test is not run.
+* Each applicable test is set up on tester's device using test case scenario. The results are checked on receiver side using its playback.
+* Detailed test cases' scenarios are not listed here at the moment.
 
 ### Full regression test
 
