@@ -33,8 +33,8 @@ Some notes on tests table:
 |8|Stream pause|Nimble|+|+|+||During broadcast, long tap on Start sets the stream on pause. Check that video and audio are in sync after these pauses.|
 |9|Video-only|Nimble|+|+|+||Set all connections into video-only mode|
 |10|Audio-only|Nimble|+|+||+|Set connections into audio-only mode|
-|11|Full audio-only capture|Nimble|+|+|+||Settings / Audio / Audio-only capture disables video preview and sends audio-only streams|
-|12|HEVC to Nimble|Nimble|+|+|+||Check if H.265 is delivered and played|
+|11|Full audio-only capture|Nimble|+|+|+|+|Settings / Audio / Audio-only capture disables video preview and sends audio-only streams|
+|12|HEVC to Nimble|Nimble|+|+|+|+|Check if H.265 is delivered and played|
 |13|IPv6|Nimble||+|||make sure IPv6 delivery works|
 |14|Endurance test|Nimble|+|+||+|Make it sweat! Run 3 simultaneous connections for at least 1 hour without stopping, periodically set pauses, switch cameras etc.|
 |15|Basic Wowza|Wowza|+|+|+||Stream into Wowza Streaming Engine|
