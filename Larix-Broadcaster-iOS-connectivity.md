@@ -41,7 +41,7 @@ Some notes on tests table:
 |15|Basic Wowza|Wowza|+|+|+||Stream into Wowza Streaming Engine|
 |16|RTMP Auth|Wowza|+||||Wowza Engine with Target type="RTMP authentication"|
 |17|Wowza SSL|Wowza|+||||RTMP over SSL|
-|18|Wowza HEVC|Wowza|+|+|+||Check if HEVC is delivered and played via Wowza Engine|
+|18|Wowza HEVC|Wowza||+|+||Check if HEVC is delivered and played via Wowza Engine|
 |19|Wowza Cloud|Wowza Cloud|+|+|+||Stream into Wowza Streaming Cloud|
 |20|Cloud RTMP Auth|Wowza Cloud|+||||Wowza Cloud with Target type="RTMP authentication"|
 |21|YouTube|YouTube Live|+||||YouTube has its specific requirements for ingest|
