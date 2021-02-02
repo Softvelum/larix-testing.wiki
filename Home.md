@@ -13,4 +13,4 @@ For some releases we run limited sets of tests, e.g. if protocols processing was
 
 Other products and functional areas will also be described soon like Larix Player for Android and iOS.
 
-You may also find useful our (Larix Broadcaster SDK tutorials](https://github.com/WMSPanel/larix-sdk-examples).
+You may also find useful our [Larix Broadcaster SDK tutorials](https://github.com/WMSPanel/larix-sdk-examples).
