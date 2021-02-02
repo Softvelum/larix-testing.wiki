@@ -12,3 +12,5 @@ Other functional tests like image orientation, ABR, audio processing, stream rec
 For some releases we run limited sets of tests, e.g. if protocols processing was not affected then only a subset of regression plan is used to test Larix against Nimble, Wowza and some of the social networks.
 
 Other products and functional areas will also be described soon like Larix Player for Android and iOS.
+
+You may also find useful our (Larix Broadcaster SDK tutorials](https://github.com/WMSPanel/larix-sdk-examples).
