@@ -47,19 +47,17 @@ Some notes on tests table:
 |21|YouTube|YouTube Live|+|||||YouTube has its specific requirements for ingest|
 |22|Facebook|Facebook Live|+|||||Facebook works only via RTMPS|
 |23|Twitch|Twitch|+|||||Twitch is easy to stream|
-|25|Limelight Auth|Limelight|+|||||Limelight authentication is tested via Dacast web service, use Target type="Limelight"|
-|26|Akamai Auth|Akamai|+|||||Akamai authentication is tested via Dacast web service, use Target type="Akamai"|
-|27|SRTMini streamid|SRTMiniServer||+||||Test SRT streamid parameter with SRTMiniServer|
-|28|Basic vMix|vMix||+||||Stream into vMix|
-|29|SRT OBS|OBS||+||||Stream into Open Broadcaster Software OBS Studio media source|
-|30|Basic SRT|srt-live-transmit||+||||Use srt-live-transmit official reference tool from SRT Alliance|
-|31|Stransmit streamid|srt-live-transmit||+||||Test SRT streamid parameter|
-|32|SRT passphrase|srt-live-transmit||+||||Test SRT encryption|
-|33|HEVC SRT|srt-live-transmit||+||||Check if H.265/HEVC is delivered and played|
-|34|RIST|ristreceiver||||+||ristreceiver is an official reference tool from libRIST library|
-|35|HEVC RIST|ristreceiver||||+||Check if HEVC is delivered via ristreceiver and played|
-|36|RIST auth|ristreceiver||||+||Test RIST with password|
-|37|RIST Main|ristreceiver||||+||RIST Main profile|
-|38|RIST Simple|ristreceiver||||+||RIST Simple profile|
-|39|Dolby.io WebRTC|Dolby.io|||||+|Basic streaming|
-|40|CloudFlare Stream WebRTC|CloudFlare Stream|||||+|Basic streaming|
+|24|SRTMini streamid|SRTMiniServer||+||||Test SRT streamid parameter with SRTMiniServer|
+|25|Basic vMix|vMix||+||||Stream into vMix|
+|26|SRT OBS|OBS||+||||Stream into Open Broadcaster Software OBS Studio media source|
+|27|Basic SRT|srt-live-transmit||+||||Use srt-live-transmit official reference tool from SRT Alliance|
+|28|Stransmit streamid|srt-live-transmit||+||||Test SRT streamid parameter|
+|29|SRT passphrase|srt-live-transmit||+||||Test SRT encryption|
+|30|HEVC SRT|srt-live-transmit||+||||Check if H.265/HEVC is delivered and played|
+|31|RIST|ristreceiver||||+||ristreceiver is an official reference tool from libRIST library|
+|32|HEVC RIST|ristreceiver||||+||Check if HEVC is delivered via ristreceiver and played|
+|33|RIST auth|ristreceiver||||+||Test RIST with password|
+|34|RIST Main|ristreceiver||||+||RIST Main profile|
+|35|RIST Simple|ristreceiver||||+||RIST Simple profile|
+|36|Dolby.io WebRTC|Dolby.io|||||+|Basic streaming|
+|37|CloudFlare Stream WebRTC|CloudFlare Stream|||||+|Basic streaming|
